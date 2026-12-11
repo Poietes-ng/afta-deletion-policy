@@ -66,4 +66,3 @@ Questions about this policy or your data: **[info@afta.app](mailto:info@afta.app
 
 ---
 
-© 2026 Habani Ltd
